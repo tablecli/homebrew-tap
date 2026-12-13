@@ -1,25 +1,25 @@
 class Tablecli < Formula
   desc "Fast, portable terminal UI for browsing databases"
   homepage "https://github.com/tablecli/tablecli"
-  version "0.3.1"
+  version "0.3.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tablecli/tablecli/releases/download/v0.3.1/tablecli-aarch64-apple-darwin.tar.xz"
-      sha256 "b83d1cc9320ccb425ea6e2ad4ef9c85c2d5f55635553c2407d8701fe22247455"
+      url "https://github.com/tablecli/tablecli/releases/download/v0.3.2/tablecli-aarch64-apple-darwin.tar.xz"
+      sha256 "f2600b7974c243812acbc23f33af2dec796bdcddd2105bf270c11a7561081a12"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tablecli/tablecli/releases/download/v0.3.1/tablecli-x86_64-apple-darwin.tar.xz"
-      sha256 "e91c6a0da24ca368d294bf7f3ae8ed3149ec85a2234788f5219babe1079d57a6"
+      url "https://github.com/tablecli/tablecli/releases/download/v0.3.2/tablecli-x86_64-apple-darwin.tar.xz"
+      sha256 "576e087a02fe0fdb010c16d6f294ddb2156b3627dcf364982a976c690649978e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/tablecli/tablecli/releases/download/v0.3.1/tablecli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3c0c24346bc2127cd0c0c30eecc2fadd55b25b0d825e7e5c1f0e84e89a8ec757"
+      url "https://github.com/tablecli/tablecli/releases/download/v0.3.2/tablecli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bf6b0a4012f3c9fa126d95dc7f21ec7215fa707b2e7ecd896e9bf3d7598f26df"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tablecli/tablecli/releases/download/v0.3.1/tablecli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "cf758e65ef629fa8bd48fbe187d7e8f7e0c7ec4ac2063aec258f3adcc56d8cd5"
+      url "https://github.com/tablecli/tablecli/releases/download/v0.3.2/tablecli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7e36182f6abe6a6bdb4bf865b7e6869e6c130c42092d033001f3dbe0f853c2ea"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
